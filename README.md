@@ -1,2 +1,5 @@
 # edge-vault
-Lightweight Kotlin utilities and helpers (edge-vault)
+
+Lightweight `Kotlin` utilities maintained by @phantomvaultxo.
+
+- Focus: Automating infrastructure so deployments feel uneventful.
